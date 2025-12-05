@@ -1,0 +1,3 @@
+client-files = [ 'client.js' ]
+client-main = 'client.js'
+type = 'js'
